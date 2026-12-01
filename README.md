@@ -1,4 +1,4 @@
-### Hi there, I'm Melvin Masiga 👋
+### Hi there, I'm Melvin Imbuga  👋
 
 **AI Data Annotation Specialist | Team Lead | Digital Operations & Content Strategist**
 
