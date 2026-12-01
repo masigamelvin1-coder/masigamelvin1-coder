@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Melvin Masiga 👋
 
-<!--
-**masigamelvin1-coder/masigamelvin1-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Data Annotation Specialist | Team Lead | Digital Operations & Content Strategist**
 
-Here are some ideas to get you started:
+I bring 2+ years of experience leading distributed teams of 200+ AI data annotators, designing quality-assurance rubrics, and building scalable digital content and e-commerce workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 **AI & Data Operations:** RLHF, bounding-box/text annotation, QA auditing, workflow automation
+- 📈 **Digital Growth & Content:** Organic social strategy (1M+ views generated), Shopify & e-commerce operations
+- 🛠️ **Tools & Platforms:** Python, GitHub, Notion, Shopify, CapCut, AI Labeling Platforms
+- 📍 **Location:** Nairobi, Kenya (Available for remote global roles)
+
+### Featured Work
+- **[smart-label-tool-](https://github.com/masigamelvin1-coder/smart-label-tool-)**: An AI data annotation workflow tool built to streamline labeling accuracy and reviewer efficiency.
