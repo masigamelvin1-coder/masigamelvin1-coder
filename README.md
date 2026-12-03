@@ -6,7 +6,7 @@ I bring 2+ years of experience leading distributed teams of AI data annotators a
 
 - 🤖 **AI & Data Operations:** RLHF, bounding-box/text annotation, QA auditing, workflow automation
 - 📈 **Digital Growth & Content:** Organic social strategy (1M+ views generated), Shopify & e-commerce operations
-- 🛠️ **Tools & Platforms:** Python, GitHub, Notion, Shopify, CapCut, AI Labeling Platforms
+- 🛠️ **Tools & Platforms:** Python, GitHub, Notion, Shopify, CapCut, AI Labeling Platforms,Remotask.
 - 📍 **Location:** Nairobi, Kenya (Available for remote global roles)
 
 ### Featured Work
